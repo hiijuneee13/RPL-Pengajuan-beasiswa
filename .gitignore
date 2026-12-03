@@ -1,0 +1,4 @@
+data/*.sqlite
+storage/uploads/*
+!storage/uploads/.gitkeep
+dist/
